@@ -1,3 +1,7 @@
+<p align="center">
+  <strong>简体中文</strong> · <a href="./OSINT_PRIOR_ART_TIMELINE.en.md"><strong>English</strong></a> · <a href="../README.md">返回主页</a>
+</p>
+
 # 公开先发时间轴与零修改版源码仓库核查报告（V2 公开版）
 
 > **采集边界声明**：本报告仅基于公开网页、GitHub 公开 REST API 及本地只读 Git 提交历史整理（核查日期：`2026-12-31`），零越权探测、零绕过反爬/验证码、零人肉隐私、不引用未审计的第三方软件或无关平台个人主页。

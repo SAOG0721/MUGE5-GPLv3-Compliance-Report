@@ -1,3 +1,7 @@
+<p align="center">
+  <strong>简体中文</strong> · <a href="./FORENSICS_SUMMARY_PUBLIC.en.md"><strong>English</strong></a> · <a href="../README.md">返回主页</a>
+</p>
+
 # 公开版静态技术取证摘要（V2 校准版 · Public Redacted Forensics Summary）
 
 > **零二进制与零泄露声明**：本文件面向开源社区公开复核。本仓库不含任何 `.exe`/`.dll`/`.pri` 二进制及第三方视频截帧；本机路径与私域标识均已收紧脱敏（`<LOCAL_SAMPLE_PATH>`、`<REDACTED>`、`mu*******`）。任意持有目标安装包的第三方均可通过 [`../verify_muge5_forensics.py`](../verify_muge5_forensics.py) 纯静态、零执行复现全部 **28 项**技术断言。

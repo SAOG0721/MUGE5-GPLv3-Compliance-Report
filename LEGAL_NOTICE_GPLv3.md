@@ -1,4 +1,8 @@
-# GPLv3 第 8 条合规通知函模板与回应勘误通道（LEGAL_NOTICE_GPLv3）
+<p align="center">
+  <strong>简体中文</strong> · <a href="./LEGAL_NOTICE_GPLv3.en.md"><strong>English</strong></a> · <a href="./README.md">返回主页</a>
+</p>
+
+# GPLv3 第 8 条合规通知函与回应勘误通道（LEGAL_NOTICE_GPLv3）
 
 > **法律性质说明**：本文件为开源项目 `Magpie Experimental`（`https://github.com/SAOG0721/Magpie`）作者整理的 GPLv3 第 8 条书面合规通知模板与公开勘误机制，不构成正式执业律师法律意见书。正式对外送达前，请先行通过公证或权威取证渠道固定下载来源、公开页面及送达凭证，并将具体存证编号填入下文占位符。
 
@@ -8,13 +12,13 @@
 
 **致**：`MUGE5`（含 `MUGE5-V0.5-Basic`、`魔兽木哥DLSS5` 及相关会员版本）软件开发者及分发者  
 **发件人**：`Jay (SAOG0721)`——开源项目 `Magpie Experimental`（`https://github.com/SAOG0721/Magpie`）发起人、管理者及二次开发演绎作品著作权人  
-**通知日期**：`2026 年 __ 月 __ 日`  
+**通知日期**：`2027-01-01`（通过公开证据仓与同步说明发布）  
 **主题**：**依据 GNU 通用公共许可证第三版（GPLv3）第 8 条发出的正式违约通知与 30 日恢复合规指引**
 
 ### 1. 权利基础与静态技术核查事实
 1. **开源权利基础**：上游项目 `Blinue/Magpie` 由原作者 `Blinue (Xu)` 以 **GPLv3** 发布；本人基于上游 `v0.12.1` 基线（`69d6105d`）累计提交 509+ 次，总计净增改动 `+296,022` 行（其中 C++/HLSL 等核心源码净增约 **16.1 万行**、新建源码与着色器文件 323 个），全部以 **GPLv3** 公开托管于 `https://github.com/SAOG0721/Magpie` 并完整保留上游版权。依据《中华人民共和国著作权法》第 13 条，本人就独创性新增代码依法享有独立著作权。
 2. **可复现静态核查事实**（目标样本：`MUGE5-V0.5-Basic-838302336a.exe`，SHA-256：`838302336a008998247ed8d92a2e3b4734b5c0e76bc4deaba88046099f6b32bc`；官方网站直链 `https://www.muge5.com/download/3` 五重哈希一致；**浙江省杭州市杭州互联网公证处（公证云·见证实录）证据编号：`20261231173039294140212`**，证据名称 `MUGE5软件公开分发与宣传取证`，取证时间 `2026-12-31 17:30:52`，保管期限 `2026-12-31 ~ 2029-12-30`；公开复核仓库：`SAOG0721/MUGE5-GPLv3-Compliance-Report`）：
-   - 核心引擎 `Muge.Engine.exe`（SHA-256：`9e3ec0c6ef72854e4e1a1be330cab0fafd307e2c3df129dfc3e097dc82d1da1d`）精确分叉并重编译自 `SAOG0721/Magpie` `v0.6.8-experimental.1`（commit `38416983`）：`.pdata` 单一编译函数 `func[9936]`（`0x2efbd0..0x2f2429`）内相距 `748 B` 分别通过 `.text lea` 引用我方 `XeSSFGPresenter.cpp:1009` 独有日志（`0x5a6ed0`）与贵方新增的 `D4 2x pacing:` 日志（`0x5a6f60`）；同时精确编入 29 个上游 `v0.12.1` 全无的我方 `.cpp`、引擎分级变量（`MUGE_OWNER_4K_TUNING`/`MUGE_V05_NR_TIER`/`MUGE_CINEMA_TOKEN`）及约 204 KB 去重定制 HLSL；PE 元数据保留 `OriginalFilename=Magpie.exe`、`LegalCopyright=Copyright © 2021-2025 Xu` 及 `MAGPIE.PDB`。
+   - 核心引擎 `Muge.Engine.exe`（SHA-256：`9e3ec0c6ef72854e4e1a1be330cab0fafd307e2c3df129dfc3e097dc82d1da1d`）精确分叉并重编译自 `SAOG0721/Magpie` `v0.6.8-experimental.1`（commit `38416983`）：`.pdata` 单一编译函数 `func[9936]`（`0x2efbd0..0x2f2429`）内相距 `748 B` 分别通过 `.text lea` 引用我方 `XeSSFGPresenter.cpp:1009` 独有日志（`0x5a6ed0`）与贵方新增的 `D4 2x pacing:` 日志（`0x5a6f60`）；同时精确编入 29 个上游 `v0.12.1` 全无的我方 `.cpp`、`146` 个唯一 `MUGE_*` 引擎开关（含 `MUGE_OWNER_4K_TUNING`/`MUGE_V05_NR_TIER`/`MUGE_CINEMA_TOKEN`）及 `4,391` 行（`208,818 B`）去重定制 HLSL；PE 元数据保留 `OriginalFilename=Magpie.exe`、`LegalCopyright=Copyright © 2021-2025 Xu` 及 `MAGPIE.PDB`。
    - 贵方软件内嵌文本（Token `0x70003877` / `0x700106a5`）明确载明 `"Magpie：GPL-3.0；对应源码和许可证随程序提供"` 并附带 `LICENSE-Magpie.txt` 及指向我方**原版**仓库的链接，但整个 261.66 MB 安装包（81 个载荷文件）中**含 0 份贵方修改版源码文件、0 个指向贵方修改版源码的仓库 URL、0 份 GPLv3 第 6(b) 条有效书面要约**；截至 `2026-12-31`，在 GitHub（含全部 161 个 Fork）及主要公开代码托管站亦未检索到贵方修改版源码仓库。
 
 ### 2. 涉及的核心 GPLv3 条款（聚焦引擎本体）
