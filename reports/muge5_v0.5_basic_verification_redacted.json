@@ -1,0 +1,604 @@
+{
+  "schema_version": "2.0.0",
+  "verified_at_utc": "2026-12-31T09:01:39.388009+00:00",
+  "redacted": true,
+  "static_analysis_only": true,
+  "executed_any_target_binary": false,
+  "all_checks_passed": true,
+  "assertions": {
+    "outer_sha256_matches": true,
+    "outer_size_matches": true,
+    "clr_resources_count_203": true,
+    "us_heap_count_2160_empty_at_index_11": true,
+    "payload_files_count_81": true,
+    "payload_license_notice_files_count_9": true,
+    "payload_source_code_files_zero": true,
+    "dotnet_modified_source_repo_urls_zero": true,
+    "gpl3_license_present_and_exact": true,
+    "third_party_notices_lf_sha256_matches_v068_exp1": true,
+    "engine_sha256_matches": true,
+    "engine_version_original_filename_magpie": true,
+    "engine_version_product_name_muge_dlss5": true,
+    "engine_version_copyright_xu": true,
+    "engine_pdb_is_magpie_pdb_and_guid_matches": true,
+    "engine_commit_38416983_at_0x5a6ed0": true,
+    "engine_muge_d4_pacing_at_0x5a6f60": true,
+    "engine_same_compiled_function_func9936_xrefs_748b": true,
+    "engine_v068_0_removed_string_absent": true,
+    "exact_29_saog0721_cpp": true,
+    "engine_hardcoded_saog0721_urls_count_9": true,
+    "engine_tier_flags_present_3": true,
+    "engine_embedded_custom_hlsl_ge_195kb": true,
+    "dotnet_gpl_source_claim_present": true,
+    "dotnet_membership_gating_present": true,
+    "pri_reskin_blunder_zh_starts_0x270ed4": true,
+    "proprietary_muge0501_blobs_count_6": true,
+    "embedded_rsa_public_keys_count_2": true
+  },
+  "outer_installer": {
+    "filename": "MUGE5-V0.5-Basic-838302336a.exe",
+    "size_bytes": 261658624,
+    "sha256": "838302336a008998247ed8d92a2e3b4734b5c0e76bc4deaba88046099f6b32bc",
+    "pe_timestamp_utc": "2026-12-30T12:47:00+00:00",
+    "authenticode": {
+      "Status": "NotSigned",
+      "StatusMessage": "The file <LOCAL_SAMPLE_PATH> is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170",
+      "SignerSubject": null,
+      "checked": true
+    },
+    "version_info": {
+      "Comments": "MUGE5 V0.5 基础版 用户端",
+      "CompanyName": "木哥",
+      "FileDescription": "MUGE5 V0.5 基础版 用户端",
+      "FileVersion": "0.5.0.0",
+      "InternalName": "MUGE5-V0.5-基础版.exe",
+      "LegalCopyright": "Copyright © 2026 木哥；第三方组件版权归各自权利人，许可见随附文件。",
+      "OriginalFilename": "MUGE5-V0.5-基础版.exe",
+      "ProductName": "MUGE5 游戏画质增强工具",
+      "ProductVersion": "0.5-2K",
+      "Assembly Version": "0.5.0.0"
+    },
+    "clr_runtime_version": "v4.0.30319",
+    "clr_manifest_resource_count": 203,
+    "clr_user_string_count": 2160,
+    "clr_user_string_empty_indices": [
+      11
+    ]
+  },
+  "payload_zip": {
+    "resource_name": "muge.payload",
+    "size_bytes": 203984033,
+    "sha256": "3b16099e627fcbfdf088d6dd93971a993e82d1f938f065a675e8e76a06f39475",
+    "total_files": 81,
+    "license_notice_files_count": 9,
+    "license_notice_files": [
+      "AMD-FSR1-LICENSE.txt",
+      "Cinema-CAS-MIT-LICENSE.txt",
+      "Cinema-LICENSE.txt",
+      "INTEL-XESS-LICENSE.txt",
+      "INTEL-XESS-THIRD-PARTY.txt",
+      "LICENSE-Magpie.txt",
+      "NVIDIA-DLSS-LICENSE.txt",
+      "NVIDIA-NVAPI-LICENSE.txt",
+      "THIRD-PARTY-NOTICES.md"
+    ],
+    "source_code_files_count": 0,
+    "source_code_files": [],
+    "payload_hashes_json_checked": 80,
+    "payload_hashes_json_mismatches": 0,
+    "license_magpie_txt": {
+      "present": true,
+      "size_bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "third_party_notices_md_attribution_anchor": {
+      "present": true,
+      "raw_size_bytes": 9048,
+      "lf_size_bytes": 8959,
+      "raw_sha256": "6eaacc4c992665ffff7f9f0dbeb390619b6954a5cf734693ac7e95e6ff821af8",
+      "lf_sha256": "cba232a4aa8d2176f107a5a6a8ae748bbc27f38afb21a8c0b3726985166572df",
+      "matches_saog0721_v068_experimental_range": true
+    }
+  },
+  "engine_binary": {
+    "filename": "Muge.Engine.exe",
+    "size_bytes": 7460352,
+    "sha256": "9e3ec0c6ef72854e4e1a1be330cab0fafd307e2c3df129dfc3e097dc82d1da1d",
+    "version_info": {
+      "FileVersion": "0.4.1",
+      "ProductVersion": "0.4.1",
+      "InternalName": "Magpie.exe",
+      "LegalCopyright": "Copyright © 2021-2025 Xu",
+      "OriginalFilename": "Magpie.exe",
+      "ProductName": "魔兽木哥DLSS5"
+    },
+    "rsds_pdb": {
+      "offset": "0x5d84c0",
+      "guid": "{4a86129d-263b-7767-4dd8-29f5e367c7bc}",
+      "age": 5,
+      "pdb_path": "G:\\MUGE5V0.4开发\\release\\V05-R1-Focus-Basic\\构建\\工作\\basic\\MAGPIE.PDB"
+    },
+    "commit_38416983_same_function_proof": {
+      "saog0721_xessfg_log_file_offset": "0x5a6ed0",
+      "saog0721_xessfg_log_rva": "0x5a82d0",
+      "saog0721_xessfg_log_text": "XeSSFG SDK output: requested={}x frames={} submissions={} partialBursts={} lastFrames={} lastFGResult={} motionFrames={} (not display events)",
+      "saog0721_text_lea_xref_rvas": [
+        "0x2f165b"
+      ],
+      "muge_d4_pacing_file_offset": "0x5a6f60",
+      "muge_d4_pacing_rva": "0x5a8360",
+      "muge_d4_pacing_text": "D4 2x pacing: syncInterval={} tearing={} realSubmitGapP50={:.3f} P95={:.3f} P99={:.3f} ms partialBursts={}/120 missingOrResetMotion={}/120 (not display events)",
+      "muge_d4_pacing_text_lea_xref_rvas": [
+        "0x2f136f"
+      ],
+      "xref_distance_bytes": 748,
+      "same_compiled_function": true,
+      "enclosing_pdata_function": {
+        "func_index": 9936,
+        "begin_rva": "0x2efbd0",
+        "end_rva": "0x2f2429",
+        "size_bytes": 10329,
+        "unwind_rva": "0x6150ac"
+      },
+      "rdata_separator_hex": "000000",
+      "v068_0_removed_string_absent": true
+    },
+    "saog0721_exclusive_cpp_count": 29,
+    "saog0721_exclusive_magpie_core_cpp_count": 21,
+    "saog0721_exclusive_cpps": [
+      {
+        "filename": "XeSSFGPresenter.cpp",
+        "leaked_build_path": "G:\\MUGE5-V041-XESS-Pair-Repair\\构建\\XeSSFGPresenter.cpp"
+      },
+      {
+        "filename": "AmdOpticalFlowProvider.cpp",
+        "leaked_build_path": "G:\\MUGE5V0.4开发\\release\\V05-Pace9-Twin-Owner\\2K-Motion\\构建\\native\\AmdOpticalFlowProvider.cpp"
+      },
+      {
+        "filename": "DLSSFrameGenerator.cpp",
+        "leaked_build_path": "G:\\MUGE5V0.4开发\\release\\V05-Pace9-Twin-Owner\\2K-Motion\\构建\\native\\DLSSFrameGenerator.cpp"
+      },
+      {
+        "filename": "DLSSNRTemporal.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\DLSSNRTemporal.cpp"
+      },
+      {
+        "filename": "DLSSSRUpscaler.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\DLSSSRUpscaler.cpp"
+      },
+      {
+        "filename": "FSR2Upscaler.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\FSR2Upscaler.cpp"
+      },
+      {
+        "filename": "FSR2ZeroMVUpscaler.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\FSR2ZeroMVUpscaler.cpp"
+      },
+      {
+        "filename": "FSR3Upscaler.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\FSR3Upscaler.cpp"
+      },
+      {
+        "filename": "FSR3ZeroMVUpscaler.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\FSR3ZeroMVUpscaler.cpp"
+      },
+      {
+        "filename": "FrameGuidanceD3D12Interop.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\FrameGuidanceD3D12Interop.cpp"
+      },
+      {
+        "filename": "FrameGuidanceService.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\FrameGuidanceService.cpp"
+      },
+      {
+        "filename": "HalfResOpticalFlow.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\HalfResOpticalFlow.cpp"
+      },
+      {
+        "filename": "HdrCaptureProcessor.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\HdrCaptureProcessor.cpp"
+      },
+      {
+        "filename": "HdrDiagnostics.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\HdrDiagnostics.cpp"
+      },
+      {
+        "filename": "HdrSurfaceAdapter.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\HdrSurfaceAdapter.cpp"
+      },
+      {
+        "filename": "NgxD3D12Core.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\NgxD3D12Core.cpp"
+      },
+      {
+        "filename": "ParameterInputHost.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\ParameterInputHost.cpp"
+      },
+      {
+        "filename": "PassThroughFrames.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\PassThroughFrames.cpp"
+      },
+      {
+        "filename": "RTXVideoDenoiser.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\RTXVideoDenoiser.cpp"
+      },
+      {
+        "filename": "RTXVideoHdr.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\RTXVideoHdr.cpp"
+      },
+      {
+        "filename": "ReflexController.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\ReflexController.cpp"
+      },
+      {
+        "filename": "XeSSUpscaler.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\XeSSUpscaler.cpp"
+      },
+      {
+        "filename": "XeSSZeroMVUpscaler.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\XeSSZeroMVUpscaler.cpp"
+      },
+      {
+        "filename": "ZeroFrameGuidanceProvider.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie.Core\\ZeroFrameGuidanceProvider.cpp"
+      },
+      {
+        "filename": "EffectCatalog.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie\\EffectCatalog.cpp"
+      },
+      {
+        "filename": "ErrorService.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie\\ErrorService.cpp"
+      },
+      {
+        "filename": "ScalingModesPage.EffectPicker.cpp",
+        "leaked_build_path": "H:\\MUGE5-V04-Capture-Pacing\\engine\\src\\native\\src\\Magpie\\ScalingModesPage.EffectPicker.cpp"
+      },
+      {
+        "filename": "FrameTrace.cpp",
+        "leaked_build_path": "H:\\MUGE5-V041-Game-Throughput\\构建\\FrameTrace.cpp"
+      },
+      {
+        "filename": "DLSSNRFilter.cpp",
+        "leaked_build_path": "H:\\MUGE5-V05-4K-Universal\\构建\\native\\DLSSNRFilter.cpp"
+      }
+    ],
+    "hardcoded_saog0721_urls_count": 9,
+    "hardcoded_saog0721_urls": [
+      {
+        "offset": "0x416140",
+        "url": "https://github.com/SAOG0721/Magpie/issues/new?assignees=&labels=bug&template=01_bug.yaml"
+      },
+      {
+        "offset": "0x416230",
+        "url": "https://github.com/SAOG0721/Magpie/discussions"
+      },
+      {
+        "offset": "0x416290",
+        "url": "https://github.com/SAOG0721/Magpie/issues/new?assignees=&labels=enhancement&template=03_request.yaml"
+      },
+      {
+        "offset": "0x416360",
+        "url": "https://github.com/SAOG0721/Magpie/blob/experimental/docs/FAQ.md"
+      },
+      {
+        "offset": "0x4163f0",
+        "url": "https://github.com/SAOG0721/Magpie/blob/experimental/CONTRIBUTING_ZH.md"
+      },
+      {
+        "offset": "0x416480",
+        "url": "https://github.com/SAOG0721/Magpie/blob/experimental/docs/FAQ%20(EN).md"
+      },
+      {
+        "offset": "0x416510",
+        "url": "https://github.com/SAOG0721/Magpie/blob/experimental/CONTRIBUTING.md"
+      },
+      {
+        "offset": "0x421210",
+        "url": "https://github.com/SAOG0721/Magpie/blob/experimental/docs/%E5%85%B3%E4%BA%8E%E8%A7%A6%E6%8E%A7%E6%94%AF%E6%8C%81.md"
+      },
+      {
+        "offset": "0x421400",
+        "url": "https://github.com/SAOG0721/Magpie/blob/experimental/docs/About%20touch%20support.md"
+      }
+    ],
+    "engine_tier_flags": [
+      {
+        "flag": "MUGE_OWNER_4K_TUNING",
+        "encoding": "ascii",
+        "file_offset": "0x573450",
+        "rva": "0x574850"
+      },
+      {
+        "flag": "MUGE_V05_NR_TIER",
+        "encoding": "ascii",
+        "file_offset": "0x44a938",
+        "rva": "0x44bd38"
+      },
+      {
+        "flag": "MUGE_CINEMA_TOKEN",
+        "encoding": "ascii",
+        "file_offset": "0x42ab50",
+        "rva": "0x42bf50"
+      }
+    ],
+    "embedded_custom_hlsl_not_in_saog0721": {
+      "raw_block_count": 10,
+      "raw_total_bytes": 376799,
+      "raw_total_lines": 7740,
+      "deduplicated_unique_bytes": 208818,
+      "deduplicated_unique_lines": 4391,
+      "blocks": [
+        {
+          "file_offset": "0x452360",
+          "size_bytes": 82726,
+          "line_count": 1647,
+          "primary_unique": true,
+          "sha256": "7d74298fe77d8893fec269f700bb1a5872cee42dd7b4e4c9aa0ea4da57f0b64a"
+        },
+        {
+          "file_offset": "0x4666b0",
+          "size_bytes": 85255,
+          "line_count": 1702,
+          "primary_unique": true,
+          "sha256": "301dd8c77e35ac79f6c2f6e3a246b00b1aae82211eef122fd5d3910e4d92141b"
+        },
+        {
+          "file_offset": "0x549400",
+          "size_bytes": 85255,
+          "line_count": 1702,
+          "primary_unique": false,
+          "sha256": "43e99410df8c7e0d94252797e26b3f967da9e787d925674afc283be45c6eac19"
+        },
+        {
+          "file_offset": "0x55e120",
+          "size_bytes": 82726,
+          "line_count": 1647,
+          "primary_unique": false,
+          "sha256": "2d0e3faca7e9604e5fc4dc359a16183ff84bf2d85b0d2ae402d49a440ff0453d"
+        },
+        {
+          "file_offset": "0x575df0",
+          "size_bytes": 27540,
+          "line_count": 712,
+          "primary_unique": true,
+          "sha256": "a04e777cb7bb5a2e3a8ddb4a069aca096c90c492a8c069b89f40383b0ef73850"
+        },
+        {
+          "file_offset": "0x4a8e99",
+          "size_bytes": 3439,
+          "line_count": 92,
+          "primary_unique": true,
+          "sha256": "7da231e1615053ef4da22f3fce6c44eb485853d0436888ed8ff4b28110a6369b"
+        },
+        {
+          "file_offset": "0x5a7600",
+          "size_bytes": 2795,
+          "line_count": 63,
+          "primary_unique": true,
+          "sha256": "f3f98479a3355b86865a967a13a2e8ef3ed6579dd981dcd7c791b12302f9517f"
+        },
+        {
+          "file_offset": "0x5a83b9",
+          "size_bytes": 3683,
+          "line_count": 96,
+          "primary_unique": true,
+          "sha256": "abeb90754a75fded9a5fd34c904705d93100018fe58d0501792e7983d840dfd7"
+        },
+        {
+          "file_offset": "0x4318a0",
+          "size_bytes": 2721,
+          "line_count": 61,
+          "primary_unique": true,
+          "sha256": "d346ac6419ec7e4ca81e27167ad85b0067b16b0b53be954af505e7fdd94eec87"
+        },
+        {
+          "file_offset": "0x4a6550",
+          "size_bytes": 659,
+          "line_count": 18,
+          "primary_unique": true,
+          "sha256": "2c8ceef84b62cc395d78c1dcbb2df50c644d03b19659c5e228d8d2643e5fc83a"
+        }
+      ]
+    }
+  },
+  "dotnet_frontend_strings": {
+    "external_urls": [
+      "http://schemas.microsoft.com/winfx/2006/xaml",
+      "http://schemas.microsoft.com/winfx/2006/xaml/presentation",
+      "https://www.douyin.com/user/MS4wLjABAAAA***REDACTED***LYQo?from_tab_name=main"
+    ],
+    "modified_source_repo_urls_count": 0,
+    "gpl_source_claims": [
+      {
+        "token": "0x70003877",
+        "index": 460,
+        "text": "Magpie 遵循 GPL-3.0 开源许可证，相关源码及许可证按照适用许可要求提供。"
+      },
+      {
+        "token": "0x700106a5",
+        "index": 1425,
+        "text": "感谢 Blinue 与 Magpie 开源项目，以及 SAOG0721 实验分支作者。MUGE5 在其画面处理引擎基础上开发独立界面。\n\nMagpie：GPL-3.0；对应源码和许可证随程序提供。NVIDIA DLSS/NVAPI、Intel XeSS 运行库不是开源软件，按各自许可使用。\n\nMUGE5 非 NVIDIA官方产品。当前仅验证 RTX 4080 SUPER，其他显卡尚未实测。\n\n开源组件：fmt、spdlog（MIT）；parallel-hashmap（Apache-2.0）；rapidHash（BSD-2-Clause）。完整版权与许可证请查看随附文件。"
+      }
+    ],
+    "gating_and_membership_strings": [
+      {
+        "token": "0x70000e8b",
+        "index": 169,
+        "text": "mu*******"
+      },
+      {
+        "token": "0x70002dec",
+        "index": 354,
+        "text": "木哥微信：mu*******"
+      },
+      {
+        "token": "0x70003fef",
+        "index": 549,
+        "text": "兑换激活码"
+      },
+      {
+        "token": "0x70009e74",
+        "index": 1164,
+        "text": "授权已到期"
+      },
+      {
+        "token": "0x700103bc",
+        "index": 1407,
+        "text": "MUGE5 素材签名校验失败，文件可能损坏或被修改，请重新获取原版。"
+      },
+      {
+        "token": "0x70014baf",
+        "index": 1810,
+        "text": "基础版仅支持低、中画质和关闭或 2、3、4 倍补帧。"
+      },
+      {
+        "token": "0x70014be5",
+        "index": 1811,
+        "text": "开通会员版本请添加木哥微信：mu*******"
+      },
+      {
+        "token": "0x70014c61",
+        "index": 1817,
+        "text": "完整版功能 · 开通会员请添加木哥微信 mu*******"
+      },
+      {
+        "token": "0x70014c9d",
+        "index": 1818,
+        "text": "基础版已锁定"
+      },
+      {
+        "token": "0x70014de3",
+        "index": 1829,
+        "text": "程序完整性校验未通过，请重新下载完整版本。"
+      },
+      {
+        "token": "0x70014e1f",
+        "index": 1831,
+        "text": "mu*******"
+      },
+      {
+        "token": "0x7001529b",
+        "index": 1882,
+        "text": "MUGE5 更新包|*.mumu"
+      }
+    ]
+  },
+  "resources_pri": {
+    "size_bytes": 2602304,
+    "sha256": "ac13ee58de508cfc0849044c36934f531d40e5e8485e1dc876200ed009992265",
+    "traces": [
+      {
+        "tag": "reskin_blunder_extract_en",
+        "offset": "0x2461cc",
+        "substring_offset": "0x24623a",
+        "encoding": "utf-8",
+        "text": "NVIDIA VSR did not start (error -2). Exit 魔兽木哥DLSS5, extract the complete package to a folder such as C:\\Magpie\\, then run Magpie.exe from that folder and retry. Path compatibility is a possible cause. If it still fails, copy the details and include the logs."
+      },
+      {
+        "tag": "reskin_blunder_smooth_motion_en",
+        "offset": "0x2470b8",
+        "substring_offset": "0x247135",
+        "encoding": "utf-8",
+        "text": "Restart 魔兽木哥DLSS5 after each effect session to release GPU memory retained by NVIDIA Smooth Motion. Enable only when Smooth Motion is configured for Magpie."
+      },
+      {
+        "tag": "reskin_blunder_uiaccess_en",
+        "offset": "0x2465e0",
+        "substring_offset": "0x246620",
+        "encoding": "utf-8",
+        "text": "Due to system security restrictions, 魔兽木哥DLSS5 requires UIAccess privilege to support touch input."
+      },
+      {
+        "tag": "reskin_blunder_extract_zh",
+        "offset": "0x270ed4",
+        "substring_offset": "0x270f3a",
+        "encoding": "utf-16le",
+        "text": "NVIDIA VSR 暂未启动（错误 -2）。请退出 魔兽木哥DLSS5，把完整发行包重新解压到例如 C:\\Magpie\\ 的目录，再从该目录运行 Magpie.exe 并重试。路径兼容性是可能原因；若仍失败，请复制详情并附上日志。"
+      },
+      {
+        "tag": "pri_saog0721_attribution",
+        "offset": "0x57f70",
+        "substring_offset": "0x57f70",
+        "encoding": "utf-16le",
+        "text": "基于 Magpie / SAOG0721 实验分支 · GPLv3"
+      },
+      {
+        "tag": "pri_saog0721_repo_url",
+        "offset": "0x586da",
+        "substring_offset": "0x586da",
+        "encoding": "utf-16le",
+        "text": "https://github.com/SAOG0721/Magpie"
+      },
+      {
+        "tag": "pri_saog0721_license_url",
+        "offset": "0x587e2",
+        "substring_offset": "0x587e2",
+        "encoding": "utf-16le",
+        "text": "https://github.com/SAOG0721/Magpie/blob/experimental/LICENSE"
+      }
+    ]
+  },
+  "proprietary_format_frontend_resources": {
+    "note": "High-entropy mu*******-header blobs & RSA public keys embedded in the .NET frontend container (Muge.Engine.exe itself is plaintext).",
+    "muge0501_blobs_count": 6,
+    "muge0501_blobs": [
+      {
+        "name": "muge.template",
+        "size_bytes": 4984,
+        "header_magic": "mu*******",
+        "shannon_entropy_bits_per_byte": 7.9671,
+        "sha256": "6b68c69edb59e0261dce39de1549e9b987b97fa52679ce6e68180b2c95a340a8"
+      },
+      {
+        "name": "muge.effects",
+        "size_bytes": 13640,
+        "header_magic": "mu*******",
+        "shannon_entropy_bits_per_byte": 7.9861,
+        "sha256": "18146d3eb3d5fa6427a1dc9001debea6d702c6a0b47b474d93fd6cc75d6ce698"
+      },
+      {
+        "name": "muge.release",
+        "size_bytes": 1400,
+        "header_magic": "mu*******",
+        "shannon_entropy_bits_per_byte": 7.8498,
+        "sha256": "0a3d62e7f3c455eb69974f8278d6df16a306ecc693f3cd585816542e62a1811d"
+      },
+      {
+        "name": "muge.lighting",
+        "size_bytes": 1592,
+        "header_magic": "mu*******",
+        "shannon_entropy_bits_per_byte": 7.8635,
+        "sha256": "e3fa86862ed2cb27b07a1a93dc48be72a0238df3ddcc906f96c8931e1310a8cb"
+      },
+      {
+        "name": "muge.cinema",
+        "size_bytes": 1256,
+        "header_magic": "mu*******",
+        "shannon_entropy_bits_per_byte": 7.8295,
+        "sha256": "bd71d525dc57b3d378139378859762d10a1fd455b87d5320b65ed66a7f47dc7f"
+      },
+      {
+        "name": "muge.cinematic.v2",
+        "size_bytes": 2808,
+        "header_magic": "mu*******",
+        "shannon_entropy_bits_per_byte": 7.9271,
+        "sha256": "ba9155b276c75dcab1335fe5d153c20ea7af3483da9a7889f9907a45ad6aabca"
+      }
+    ],
+    "rsa_public_keys_count": 2,
+    "rsa_public_keys": [
+      {
+        "name": "muge.preset.public",
+        "size_bytes": 415,
+        "sha256": "a5b121eb1b71994c7fac40b24f463b11e7988dcc607f78ffa4ff301997ec355e"
+      },
+      {
+        "name": "muge.legacy.public",
+        "size_bytes": 415,
+        "sha256": "e9cc85285bba373289d83863f8d80e70627d07c6ec54966cefaf92ef5a81cd4e"
+      }
+    ],
+    "update_package_extension": "*.mumu"
+  }
+}

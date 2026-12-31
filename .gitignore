@@ -1,0 +1,17 @@
+# Strictly prevent third-party binaries & local temp outputs
+__pycache__/
+*.py[cod]
+*.exe
+*.dll
+*.pri
+*.pdb
+*.zip
+*.7z
+*.rar
+*.mumu
+*.dds
+*.mp4
+*.mkv
+.DS_Store
+Thumbs.db
+verification_*.json
