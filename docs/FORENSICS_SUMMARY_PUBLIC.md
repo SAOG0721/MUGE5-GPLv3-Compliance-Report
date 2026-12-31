@@ -41,11 +41,21 @@
 - `Muge.Engine.exe` 保留 **9 条** UTF-16LE `https://github.com/SAOG0721/Magpie/...` 原仓链接（`0x416140`–`0x421400`）。
 - `resources.pri` 含 88 处 `魔兽木哥DLSS5` 与 153 处 `Magpie`，保留 2 条原仓 URL（`@ 0x586da` / `@ 0x587e2`）+ 1 处独立署名条目（`@ 0x57f70`：`基于 Magpie / SAOG0721 实验分支 · GPLv3`），并出现未替换干净的报错原文（UTF-16LE 串首 `@ 0x270ed4` / UTF-8 串首 `@ 0x2461cc`：`...请退出 魔兽木哥DLSS5，把完整发行包重新解压到例如 C:\Magpie\ 的目录，再从该目录运行 Magpie.exe 并重试。`）。
 
-### 事实 ⑤：引擎本体实编分级变量与大规模定制 HLSL（客观确认 Modified Version）
-- 明文 `Muge.Engine.exe` 本体直接编入 3 项 ASCII 分级控制变量：`MUGE_OWNER_4K_TUNING`（`@ 0x573450`）、`MUGE_V05_NR_TIER`（`@ 0x44a938`）、`MUGE_CINEMA_TOKEN`（`@ 0x42ab50`）。
+### 事实 ⑤：引擎本体实编 146 个唯一开关与大规模定制 HLSL（客观确认 Modified Version）
+- 明文 `Muge.Engine.exe` 本体共编入 **`146` 个唯一 `MUGE_*` 环境变量开关**（ASCII 28 个 + UTF-16LE 119 个 = 原始 147 项，因 `MUGE_V05_NATIVE_NR` 在双编码重叠，去重后精确为 `146` 个），其中包含 3 项 ASCII 分级/令牌开关：`MUGE_OWNER_4K_TUNING`（`@ 0x573450`）、`MUGE_V05_NR_TIER`（`@ 0x44a938`）、`MUGE_CINEMA_TOKEN`（`@ 0x42ab50`）。
 - 引擎本体另嵌入不在 `SAOG0721/Magpie` 仓库内的定制 HLSL 着色器（`cbuffer Phase` / `RefineLocalMotion` / `Texture2D<int2> Proposed` 等），按唯一块去重共 **`208,818 B`（`4,391` 行；含重复副本 `376,799 B`）**，客观坐实引擎经过实质性二次修改。
 
-### 事实 ⑥：前端画质分级引导与专有格式资源（客观背景记录）
+### 事实 ⑥：外层 `.NET` 外壳 IL 代码成分与专有格式资源（客观量化）
+- 对 `MUGE5-V0.5-Basic-838302336a.exe`（`.NET Framework 4.x` 程序集，剔除编译器生成类型后自写 `94` 顶级类 / `2,060` 方法 / `243,904 B` IL）进行方法级净值拆分（完整脱敏数据见 [`../reports/muge5_shell_composition_redacted.json`](../reports/muge5_shell_composition_redacted.json)）：
+
+| 外壳 `.NET` 方法级分类 | 方法数 | IL 字节 | IL 占比 | 说明 |
+| :--- | ---: | ---: | ---: | :--- |
+| **UI 界面 / 相册引导 / UI 保护编辑器 / 引擎桥接 IPC** | 1,750 | 211,423 B | **86.68%** | `B1` UI 58.44% + `B2` UI 保护编辑器 13.46% + `B3` 引擎桥接 14.78% |
+| **预设配置 + 离线截图调色滑块** | 225 | 19,441 B | **7.97%** | `C` 预设配置 6.96% + `C2` `PhotoProcessor` 离线截图调色 1.01% |
+| **专职锁档 / 会员入口 / 加密验签方法** | 76 | 11,893 B | **4.88%** | *广义口径（含调用加密/锁档 API 的 56 个混合 UI/控制方法触及面）：**13.82%**（33,716 B），双口径并列披露* |
+| **争议边界（启动加密加载器）** | 9 | 1,147 B | **0.47%** | `EncryptedLoader` 启动路径 |
+| **实时超分 / 补帧算法** | 0 | 0 B | **0.00%** | `.NET` 程序集 TypeRef 中 Direct3D/DXGI/HLSL = `0`、`HttpClient`/`WebClient`/`Socket`/`System.Net` = `0`（核心渲染与补帧全部在底层 `Muge.Engine.exe`） |
+
 - 前端 `#US` 含基础版画质分级文案（Token `0x70014baf` / `0x70014c9d`）、私域 PRO 会员引导（Token `0x70014be5` / `0x70014c61`，脱敏 `mu*******`）及 `*.mumu` 更新包文案。
 - 前端容器内嵌 **6 个 `MUGE0501` 高熵专有资源**（熵值 `7.83–7.99` bits/byte，覆盖前端预设/效果元数据）与 **2 个 `<RSAKeyValue>` 公钥**；`Muge.Engine.exe` 本身未加密。
 

@@ -29,7 +29,13 @@
 3. **Reskin Artifacts, Engine-Native Modifications & Commercial Gating (Context, Not Relying on Launcher Coupling)**:
    - `Muge.Engine.exe` retains PE VersionInfo `InternalName=Magpie.exe`, `OriginalFilename=Magpie.exe`, `LegalCopyright=Copyright © 2021-2025 Xu` (changing only `ProductName` to `魔兽木哥DLSS5`) and RSDS debug path ending in **`MAGPIE.PDB`** (`@ 0x5d84c0`).
    - `resources.pri` contains broken global replace strings (`Magpie → 魔兽木哥DLSS5`, leaving `C:\Magpie\` and `Magpie.exe` intact at UTF-16LE `0x270ed4` / UTF-8 `0x2461cc`).
-   - Plaintext `Muge.Engine.exe` directly contains 3 tier/control flags (`MUGE_OWNER_4K_TUNING`, `MUGE_V05_NR_TIER`, `MUGE_CINEMA_TOKEN`) plus **~204 KB / ~4,391 lines** of deduplicated custom embedded HLSL (not present in `SAOG0721/Magpie`).
+   - Plaintext `Muge.Engine.exe` directly contains **`146` unique `MUGE_*` environment switches** (`28` ASCII + `119` UTF-16LE = `147` raw, with `MUGE_V05_NATIVE_NR` overlapping in both encodings), including 3 tier/control flags (`MUGE_OWNER_4K_TUNING`, `MUGE_V05_NR_TIER`, `MUGE_CINEMA_TOKEN`), plus **`4,391` lines / `208,818 B`** deduplicated custom embedded HLSL (not present in `SAOG0721/Magpie`).
+   - **Outer `.NET` Shell IL Code Composition** (method-level net IL across `2,060` self-written methods / `243,904 B` IL; full redacted JSON in [`reports/muge5_shell_composition_redacted.json`](./reports/muge5_shell_composition_redacted.json)):
+     - **`86.68%`** UI Shell, Album/Guide, UI Protection Editor, & Engine Bridge/IPC (`58.44%` + `13.46%` + `14.78%`);
+     - **`7.97%`** Presets/Config & Offline Screenshot Color Sliders (`6.96%` + `1.01%`);
+     - **`4.88%`** Dedicated Tier-Gating, Membership, & Signature-Verification Methods (*broad mixed-method surface touching crypto/lock APIs: **`13.82%`**, reported transparently alongside the strict dedicated figure*);
+     - **`0.47%`** Disputed Boundary (`EncryptedLoader` startup);
+     - **`0.00%`** Real-Time Super-Resolution / Frame Generation Algorithms (`0` Direct3D/DXGI/HLSL TypeRefs and `0` `HttpClient`/`WebClient`/`Socket`/`System.Net` TypeRefs in the `.NET` shell assembly).
    - **Legal boundary**: GPLv3 permits charging (§4). The core compliance gap is distributing a modified GPLv3 engine without its Corresponding Source (§5(a)/(c), §6). Whether the .NET launcher's gating or 6 high-entropy `MUGE0501` frontend resources fall under GPLv3 depends on whether the launcher and engine form a single combined work; the core finding does not rely on that question.
 
 ---
@@ -47,7 +53,7 @@ python verify_muge5_forensics.py /path/to/MUGE5-V0.5-Basic-838302336a.exe --json
 ```
 
 Expected result: **`ASSERTIONS: 28/28 PASSED | ALL_CHECKS_PASSED = True`** and exit code **`0`**.
-Pre-generated redacted output is archived in [`reports/muge5_v0.5_basic_verification_redacted.json`](./reports/muge5_v0.5_basic_verification_redacted.json).
+Pre-generated redacted outputs are archived in [`reports/muge5_v0.5_basic_verification_redacted.json`](./reports/muge5_v0.5_basic_verification_redacted.json) (binary verification) and [`reports/muge5_shell_composition_redacted.json`](./reports/muge5_shell_composition_redacted.json) (`.NET` shell IL & engine switch composition).
 
 ### Sample Provenance (Cryptographically Verified Against Official Website)
 - **Target Sample**: `MUGE5-V0.5-Basic-838302336a.exe` (`261,658,624` bytes, SHA-256 `838302336a008998247ed8d92a2e3b4734b5c0e76bc4deaba88046099f6b32bc`).

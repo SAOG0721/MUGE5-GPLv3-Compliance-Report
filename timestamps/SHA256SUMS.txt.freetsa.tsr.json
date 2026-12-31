@@ -1,15 +1,15 @@
 {
   "target_file": "SHA256SUMS.txt",
-  "target_size_bytes": 2249,
-  "target_sha256": "04c075fc6e1e053aab5b96d021874dfe7d777bd19b760438cea0290dcd414c7c",
+  "target_size_bytes": 2362,
+  "target_sha256": "e837d1d9ebfa7a713a25f01895bea8a527c74e039a38f20d2dfc76bbfa444d69",
   "tsa_provider": "freetsa",
   "tsa_url": "https://freetsa.org/tsr",
   "tsr_file": "SHA256SUMS.txt.freetsa.tsr",
-  "tsr_sha256": "088b62e7d1685ac72f3ee45f7d0536c5acbf2982de52e5f1aaa044b922abcde8",
-  "tsr_size_bytes": 4649,
+  "tsr_sha256": "ef063e83ed6a297d6374e41eef4aceedc3138549f572d0e65953752652c9efaf",
+  "tsr_size_bytes": 4651,
   "tsa_cert_file": "freetsa_tsa.crt",
   "ca_cert_file": "freetsa_cacert.pem",
-  "stamped_at_local_utc": "2026-12-31T10:05:16.870039+00:00",
+  "stamped_at_local_utc": "2026-12-31T11:44:17.397408+00:00",
   "verification": {
     "verified": true,
     "imprint_hash_algorithm": "sha256",
@@ -21,6 +21,6 @@
     "signer_cert_subject": "ST=Bayern,C=DE,L=Wuerzburg,1.2.840.113549.1.9.1=busilezas@mailbox.org,CN=www.freetsa.org,2.5.4.13=This certificate digitally signs documents and time stamp requests made using the freetsa.org online services,OU=TSA,O=Free TSA",
     "signer_cert_issuer": "C=DE,ST=Bayern,L=Wuerzburg,1.2.840.113549.1.9.1=busilezas@gmail.com,CN=www.freetsa.org,OU=Root CA,O=Free TSA",
     "ca_chain_verified": true,
-    "tsa_utc_timestamp": "2026-12-31T10:04:58.833000+00:00"
+    "tsa_utc_timestamp": "2026-12-31T11:43:59.208000+00:00"
   }
 }

@@ -1,15 +1,15 @@
 {
   "target_file": "SHA256SUMS.txt",
-  "target_size_bytes": 2249,
-  "target_sha256": "04c075fc6e1e053aab5b96d021874dfe7d777bd19b760438cea0290dcd414c7c",
+  "target_size_bytes": 2362,
+  "target_sha256": "e837d1d9ebfa7a713a25f01895bea8a527c74e039a38f20d2dfc76bbfa444d69",
   "tsa_provider": "digicert",
   "tsa_url": "http://timestamp.digicert.com",
   "tsr_file": "SHA256SUMS.txt.digicert.tsr",
-  "tsr_sha256": "ad9305cdeb9c487832141bd0a65e0a1386cf61f6a476bbc6a2e0f9d1b612e56c",
+  "tsr_sha256": "5ec113d414a7ec5dfa134cd2d627ed2696922e23df1a1c7ca7c96370dbca3ce4",
   "tsr_size_bytes": 5995,
   "tsa_cert_file": null,
   "ca_cert_file": null,
-  "stamped_at_local_utc": "2026-12-31T10:05:17.174852+00:00",
+  "stamped_at_local_utc": "2026-12-31T11:44:17.734396+00:00",
   "verification": {
     "verified": true,
     "imprint_hash_algorithm": "sha256",
@@ -21,6 +21,6 @@
     "signer_cert_subject": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1,O=DigiCert\\, Inc.,C=US",
     "signer_cert_issuer": "CN=DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1,O=DigiCert\\, Inc.,C=US",
     "ca_chain_verified": false,
-    "tsa_utc_timestamp": "2026-12-31T10:04:59+00:00"
+    "tsa_utc_timestamp": "2026-12-31T11:43:59+00:00"
   }
 }

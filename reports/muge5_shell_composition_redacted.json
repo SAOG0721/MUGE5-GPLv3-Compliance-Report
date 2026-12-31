@@ -1,0 +1,1543 @@
+{
+  "meta": {
+    "generated_at_utc": "2026-12-31T11:32:17.332168+00:00",
+    "static_analysis_only": true,
+    "executed_any_binary": false,
+    "dotnet_target": "<LOCAL_SAMPLE_PATH>",
+    "dotnet_clr_version": "v4.0.30319",
+    "dotnet_entry_token": "0x600036b",
+    "engine_target": "muge.payload/Muge.Engine.exe",
+    "redacted": true
+  },
+  "layer1_dotnet_assembly": {
+    "assembly_totals": {
+      "top_level_types": 100,
+      "all_typedefs": 400,
+      "methoddefs": 2076,
+      "total_il_bytes": 244628,
+      "typerefs": 522,
+      "assemblyrefs": 11,
+      "manifest_resources": 203,
+      "us_strings_nonempty": 2159,
+      "us_strings_total_incl_empty_idx11": 2160
+    },
+    "excluded_compiler_types": {
+      "top_classes": 6,
+      "typedefs": 15,
+      "methods": 16,
+      "il_bytes": 724,
+      "types": [
+        {
+          "name": "<>f__AnonymousType1`4",
+          "typedefs": 1,
+          "methods": 8,
+          "il_bytes": 453
+        },
+        {
+          "name": "<>f__AnonymousType0`2",
+          "typedefs": 1,
+          "methods": 6,
+          "il_bytes": 250
+        },
+        {
+          "name": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+          "typedefs": 1,
+          "methods": 1,
+          "il_bytes": 14
+        },
+        {
+          "name": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+          "typedefs": 1,
+          "methods": 1,
+          "il_bytes": 7
+        },
+        {
+          "name": "<Module>",
+          "typedefs": 1,
+          "methods": 0,
+          "il_bytes": 0
+        },
+        {
+          "name": "<PrivateImplementationDetails>",
+          "typedefs": 10,
+          "methods": 0,
+          "il_bytes": 0
+        }
+      ]
+    },
+    "muge_self_written_totals": {
+      "top_classes": 94,
+      "typedefs": 385,
+      "methods": 2060,
+      "il_bytes": 243904
+    },
+    "network_and_gpu_ref_audit": {
+      "http_or_socket_typerefs_count": 0,
+      "direct3d_dxgi_hlsl_ai_typerefs_count": 0,
+      "account_center_interface_implementations_count": 0,
+      "account_action_method_token": "0x600008f",
+      "account_action_il_bytes": 6,
+      "account_action_il_hex": "28b90400062a",
+      "basic_edition_test_il_bytes": 746,
+      "basic_edition_total_il_bytes": 1446,
+      "basic_edition_test_share_pct": 51.59,
+      "crypto_primitives_used": [
+        "StrongNameSignatureVerificationEx (P/Invoke)",
+        "RSACryptoServiceProvider (RSA-SHA256 VerifyData)",
+        "AesCryptoServiceProvider / Aes (AES-256-CBC)",
+        "HMACSHA256",
+        "SHA256"
+      ]
+    },
+    "class_level_breakdown": {
+      "B1_UI_Shell_Album_Guide": {
+        "top_classes": 32,
+        "typedefs": 215,
+        "methods": 1042,
+        "il_bytes": 149794,
+        "classes": [
+          {
+            "name": "Muge.MainWindow",
+            "typedefs": 126,
+            "methods": 566,
+            "il_bytes": 95165
+          },
+          {
+            "name": "Muge.AlbumWindow",
+            "typedefs": 29,
+            "methods": 147,
+            "il_bytes": 20390
+          },
+          {
+            "name": "Muge.WelcomeWindow",
+            "typedefs": 3,
+            "methods": 34,
+            "il_bytes": 5969
+          },
+          {
+            "name": "Muge.GuideSpotlight",
+            "typedefs": 2,
+            "methods": 19,
+            "il_bytes": 5900
+          },
+          {
+            "name": "Muge.MediaCatalog",
+            "typedefs": 6,
+            "methods": 36,
+            "il_bytes": 3364
+          },
+          {
+            "name": "Muge.GuideManager",
+            "typedefs": 4,
+            "methods": 45,
+            "il_bytes": 3341
+          },
+          {
+            "name": "Muge.GameGuideCard",
+            "typedefs": 3,
+            "methods": 13,
+            "il_bytes": 2022
+          },
+          {
+            "name": "Muge.CenterVisual",
+            "typedefs": 3,
+            "methods": 15,
+            "il_bytes": 1819
+          },
+          {
+            "name": "Muge.DesktopShortcuts",
+            "typedefs": 2,
+            "methods": 21,
+            "il_bytes": 1554
+          },
+          {
+            "name": "Muge.WindowAppearance",
+            "typedefs": 3,
+            "methods": 13,
+            "il_bytes": 1437
+          },
+          {
+            "name": "Muge.AlbumMediaCache",
+            "typedefs": 8,
+            "methods": 19,
+            "il_bytes": 1295
+          },
+          {
+            "name": "Muge.UsageInstructionsWindow",
+            "typedefs": 1,
+            "methods": 7,
+            "il_bytes": 1167
+          },
+          {
+            "name": "Muge.Ui",
+            "typedefs": 1,
+            "methods": 9,
+            "il_bytes": 1014
+          },
+          {
+            "name": "Muge.PosterFinder",
+            "typedefs": 3,
+            "methods": 6,
+            "il_bytes": 988
+          },
+          {
+            "name": "Muge.AlbumArt",
+            "typedefs": 1,
+            "methods": 4,
+            "il_bytes": 786
+          },
+          {
+            "name": "Muge.MediaStorage",
+            "typedefs": 1,
+            "methods": 9,
+            "il_bytes": 773
+          },
+          {
+            "name": "Muge.MetalNineSlice",
+            "typedefs": 1,
+            "methods": 3,
+            "il_bytes": 513
+          },
+          {
+            "name": "Muge.SkinFrame",
+            "typedefs": 1,
+            "methods": 2,
+            "il_bytes": 442
+          },
+          {
+            "name": "Muge.MediaItem",
+            "typedefs": 1,
+            "methods": 21,
+            "il_bytes": 307
+          },
+          {
+            "name": "Muge.V2Assets",
+            "typedefs": 1,
+            "methods": 6,
+            "il_bytes": 284
+          },
+          {
+            "name": "Muge.AlbumVirtualRow",
+            "typedefs": 1,
+            "methods": 2,
+            "il_bytes": 228
+          },
+          {
+            "name": "Muge.ShortcutBinding",
+            "typedefs": 1,
+            "methods": 6,
+            "il_bytes": 213
+          },
+          {
+            "name": "Muge.FilterArtwork",
+            "typedefs": 1,
+            "methods": 2,
+            "il_bytes": 174
+          },
+          {
+            "name": "Muge.Theme",
+            "typedefs": 1,
+            "methods": 3,
+            "il_bytes": 169
+          },
+          {
+            "name": "Muge.AlbumMedia",
+            "typedefs": 1,
+            "methods": 3,
+            "il_bytes": 134
+          },
+          {
+            "name": "Muge.ShellRecycleBin",
+            "typedefs": 4,
+            "methods": 23,
+            "il_bytes": 122
+          },
+          {
+            "name": "Muge.GuideStep",
+            "typedefs": 1,
+            "methods": 1,
+            "il_bytes": 69
+          },
+          {
+            "name": "Muge.MediaDirectorySettings",
+            "typedefs": 1,
+            "methods": 5,
+            "il_bytes": 64
+          },
+          {
+            "name": "Muge.ShortcutItem",
+            "typedefs": 1,
+            "methods": 1,
+            "il_bytes": 55
+          },
+          {
+            "name": "Muge.AlbumRowModel",
+            "typedefs": 1,
+            "methods": 1,
+            "il_bytes": 36
+          },
+          {
+            "name": "Muge.GuideEvent",
+            "typedefs": 1,
+            "methods": 0,
+            "il_bytes": 0
+          },
+          {
+            "name": "Muge.GuideArrow",
+            "typedefs": 1,
+            "methods": 0,
+            "il_bytes": 0
+          }
+        ],
+        "method_pct": 50.58,
+        "il_pct": 61.42,
+        "class_pct": 34.04
+      },
+      "B2_UI_Protection_Editor": {
+        "top_classes": 11,
+        "typedefs": 36,
+        "methods": 317,
+        "il_bytes": 32832,
+        "classes": [
+          {
+            "name": "Muge.UiProtectionEditor",
+            "typedefs": 13,
+            "methods": 121,
+            "il_bytes": 18138
+          },
+          {
+            "name": "Muge.UiProtection",
+            "typedefs": 3,
+            "methods": 32,
+            "il_bytes": 3128
+          },
+          {
+            "name": "Muge.UiProtectionGeometry",
+            "typedefs": 3,
+            "methods": 28,
+            "il_bytes": 2670
+          },
+          {
+            "name": "Muge.UiFixedReference",
+            "typedefs": 3,
+            "methods": 28,
+            "il_bytes": 2418
+          },
+          {
+            "name": "Muge.UiProtectionGeometryTests",
+            "typedefs": 2,
+            "methods": 6,
+            "il_bytes": 1918
+          },
+          {
+            "name": "Muge.UiProtectionEdgeSnap",
+            "typedefs": 1,
+            "methods": 5,
+            "il_bytes": 1293
+          },
+          {
+            "name": "Muge.UiEditorFrame",
+            "typedefs": 2,
+            "methods": 15,
+            "il_bytes": 1115
+          },
+          {
+            "name": "Muge.UiFollowAnchor",
+            "typedefs": 3,
+            "methods": 23,
+            "il_bytes": 1114
+          },
+          {
+            "name": "Muge.UiProtectionProfiles",
+            "typedefs": 4,
+            "methods": 12,
+            "il_bytes": 687
+          },
+          {
+            "name": "Muge.UiProtectedRegion",
+            "typedefs": 1,
+            "methods": 29,
+            "il_bytes": 217
+          },
+          {
+            "name": "Muge.UiProtectionProfile",
+            "typedefs": 1,
+            "methods": 18,
+            "il_bytes": 134
+          }
+        ],
+        "method_pct": 15.39,
+        "il_pct": 13.46,
+        "class_pct": 11.7
+      },
+      "B3_Engine_Bridge_IPC_GPU": {
+        "top_classes": 28,
+        "typedefs": 83,
+        "methods": 418,
+        "il_bytes": 36737,
+        "classes": [
+          {
+            "name": "Muge.EngineController",
+            "typedefs": 14,
+            "methods": 71,
+            "il_bytes": 15943
+          },
+          {
+            "name": "Muge.CFusionStartup",
+            "typedefs": 2,
+            "methods": 21,
+            "il_bytes": 2840
+          },
+          {
+            "name": "Muge.D4Runtime",
+            "typedefs": 7,
+            "methods": 24,
+            "il_bytes": 2394
+          },
+          {
+            "name": "Muge.GpuSelection",
+            "typedefs": 5,
+            "methods": 34,
+            "il_bytes": 2377
+          },
+          {
+            "name": "Muge.SessionLogReader",
+            "typedefs": 5,
+            "methods": 20,
+            "il_bytes": 1864
+          },
+          {
+            "name": "Muge.DisplayDiagnostics",
+            "typedefs": 6,
+            "methods": 10,
+            "il_bytes": 1856
+          },
+          {
+            "name": "Muge.Native",
+            "typedefs": 12,
+            "methods": 54,
+            "il_bytes": 1669
+          },
+          {
+            "name": "Muge.GpuCompatibility",
+            "typedefs": 2,
+            "methods": 17,
+            "il_bytes": 1361
+          },
+          {
+            "name": "Muge.Entry",
+            "typedefs": 5,
+            "methods": 11,
+            "il_bytes": 1259
+          },
+          {
+            "name": "Muge.GpuSessionVerification",
+            "typedefs": 1,
+            "methods": 14,
+            "il_bytes": 859
+          },
+          {
+            "name": "Muge.GpuAdapter",
+            "typedefs": 1,
+            "methods": 51,
+            "il_bytes": 842
+          },
+          {
+            "name": "Muge.HardwareRecommendation",
+            "typedefs": 1,
+            "methods": 2,
+            "il_bytes": 740
+          },
+          {
+            "name": "Muge.RunningWindowScanner",
+            "typedefs": 4,
+            "methods": 12,
+            "il_bytes": 702
+          },
+          {
+            "name": "Muge.RendererReadiness",
+            "typedefs": 1,
+            "methods": 11,
+            "il_bytes": 447
+          },
+          {
+            "name": "Muge.GameWindowMatcher",
+            "typedefs": 3,
+            "methods": 7,
+            "il_bytes": 282
+          },
+          {
+            "name": "Muge.GameSessionStateMachine",
+            "typedefs": 1,
+            "methods": 12,
+            "il_bytes": 261
+          },
+          {
+            "name": "Muge.ComparisonRuntime",
+            "typedefs": 2,
+            "methods": 4,
+            "il_bytes": 185
+          },
+          {
+            "name": "Muge.FreeWindowSession",
+            "typedefs": 1,
+            "methods": 9,
+            "il_bytes": 175
+          },
+          {
+            "name": "Muge.LatencyDiagnostics",
+            "typedefs": 1,
+            "methods": 6,
+            "il_bytes": 175
+          },
+          {
+            "name": "Muge.StartupDiagnostics",
+            "typedefs": 1,
+            "methods": 3,
+            "il_bytes": 147
+          },
+          {
+            "name": "Muge.RunningWindowInfo",
+            "typedefs": 1,
+            "methods": 4,
+            "il_bytes": 103
+          },
+          {
+            "name": "Muge.FreeWindowDiagnostics",
+            "typedefs": 1,
+            "methods": 2,
+            "il_bytes": 83
+          },
+          {
+            "name": "Muge.GpuScan",
+            "typedefs": 1,
+            "methods": 9,
+            "il_bytes": 67
+          },
+          {
+            "name": "Muge.GpuPreference",
+            "typedefs": 1,
+            "methods": 7,
+            "il_bytes": 52
+          },
+          {
+            "name": "Muge.GpuDevice",
+            "typedefs": 1,
+            "methods": 2,
+            "il_bytes": 47
+          },
+          {
+            "name": "Muge.HardwareSuggestion",
+            "typedefs": 1,
+            "methods": 1,
+            "il_bytes": 7
+          },
+          {
+            "name": "Muge.FreeWindowStartResult",
+            "typedefs": 1,
+            "methods": 0,
+            "il_bytes": 0
+          },
+          {
+            "name": "Muge.GameSessionState",
+            "typedefs": 1,
+            "methods": 0,
+            "il_bytes": 0
+          }
+        ],
+        "method_pct": 20.29,
+        "il_pct": 15.06,
+        "class_pct": 29.79
+      },
+      "C_Presets_Config_Photo": {
+        "top_classes": 14,
+        "typedefs": 41,
+        "methods": 229,
+        "il_bytes": 20164,
+        "classes": [
+          {
+            "name": "Muge.Cinematic",
+            "typedefs": 6,
+            "methods": 32,
+            "il_bytes": 3697
+          },
+          {
+            "name": "Muge.Cinema",
+            "typedefs": 10,
+            "methods": 36,
+            "il_bytes": 3444
+          },
+          {
+            "name": "Muge.Lighting",
+            "typedefs": 9,
+            "methods": 34,
+            "il_bytes": 3372
+          },
+          {
+            "name": "Muge.PhotoProcessor",
+            "typedefs": 1,
+            "methods": 4,
+            "il_bytes": 2411
+          },
+          {
+            "name": "Muge.Product",
+            "typedefs": 1,
+            "methods": 13,
+            "il_bytes": 2113
+          },
+          {
+            "name": "Muge.EffectChain",
+            "typedefs": 4,
+            "methods": 12,
+            "il_bytes": 1375
+          },
+          {
+            "name": "Muge.SettingsStore",
+            "typedefs": 2,
+            "methods": 12,
+            "il_bytes": 990
+          },
+          {
+            "name": "Muge.Photography",
+            "typedefs": 1,
+            "methods": 9,
+            "il_bytes": 861
+          },
+          {
+            "name": "Muge.FrameSyncSettings",
+            "typedefs": 1,
+            "methods": 5,
+            "il_bytes": 793
+          },
+          {
+            "name": "Muge.GameEntry",
+            "typedefs": 1,
+            "methods": 48,
+            "il_bytes": 452
+          },
+          {
+            "name": "Muge.Clarity",
+            "typedefs": 2,
+            "methods": 14,
+            "il_bytes": 375
+          },
+          {
+            "name": "Muge.Json",
+            "typedefs": 1,
+            "methods": 4,
+            "il_bytes": 174
+          },
+          {
+            "name": "Muge.Library",
+            "typedefs": 1,
+            "methods": 5,
+            "il_bytes": 55
+          },
+          {
+            "name": "Muge.PhotoAdjustments",
+            "typedefs": 1,
+            "methods": 1,
+            "il_bytes": 52
+          }
+        ],
+        "method_pct": 11.12,
+        "il_pct": 8.27,
+        "class_pct": 14.89
+      },
+      "A_Auth_Crypto_Paywall": {
+        "top_classes": 9,
+        "typedefs": 10,
+        "methods": 54,
+        "il_bytes": 4377,
+        "classes": [
+          {
+            "name": "Muge.BasicEdition",
+            "typedefs": 1,
+            "methods": 7,
+            "il_bytes": 1446
+          },
+          {
+            "name": "Muge.Releases",
+            "typedefs": 2,
+            "methods": 11,
+            "il_bytes": 821
+          },
+          {
+            "name": "Muge.ProtectedArtwork",
+            "typedefs": 1,
+            "methods": 5,
+            "il_bytes": 797
+          },
+          {
+            "name": "Muge.ReleaseIntegrity",
+            "typedefs": 1,
+            "methods": 4,
+            "il_bytes": 625
+          },
+          {
+            "name": "Muge.Advertisement",
+            "typedefs": 1,
+            "methods": 20,
+            "il_bytes": 567
+          },
+          {
+            "name": "Muge.PublishedPresets",
+            "typedefs": 1,
+            "methods": 2,
+            "il_bytes": 87
+          },
+          {
+            "name": "Muge.ContactConfiguration",
+            "typedefs": 1,
+            "methods": 4,
+            "il_bytes": 34
+          },
+          {
+            "name": "Muge.AccountCapability",
+            "typedefs": 1,
+            "methods": 0,
+            "il_bytes": 0
+          },
+          {
+            "name": "Muge.IAccountCenterService",
+            "typedefs": 1,
+            "methods": 1,
+            "il_bytes": 0
+          }
+        ],
+        "method_pct": 2.62,
+        "il_pct": 1.79,
+        "class_pct": 9.57
+      }
+    },
+    "method_level_breakdown": {
+      "B1_UI_Shell_Album_Guide": {
+        "methods": 1016,
+        "il_bytes": 142543,
+        "method_pct": 49.32,
+        "il_pct": 58.44
+      },
+      "A_Auth_Crypto_Paywall": {
+        "methods": 76,
+        "il_bytes": 11893,
+        "method_pct": 3.69,
+        "il_pct": 4.88
+      },
+      "C_Presets_Config_Photo": {
+        "methods": 220,
+        "il_bytes": 16978,
+        "method_pct": 10.68,
+        "il_pct": 6.96
+      },
+      "B3_Engine_Bridge_IPC_GPU": {
+        "methods": 417,
+        "il_bytes": 36048,
+        "method_pct": 20.24,
+        "il_pct": 14.78
+      },
+      "Disputed_Boundary_EncryptedLoader_Startup": {
+        "methods": 9,
+        "il_bytes": 1147,
+        "method_pct": 0.44,
+        "il_pct": 0.47
+      },
+      "C2_Offline_Photo_Color_Slider": {
+        "methods": 5,
+        "il_bytes": 2463,
+        "method_pct": 0.24,
+        "il_pct": 1.01
+      },
+      "B2_UI_Protection_Editor": {
+        "methods": 317,
+        "il_bytes": 32832,
+        "method_pct": 15.39,
+        "il_pct": 13.46
+      }
+    },
+    "broad_paywall_crypto_touched_methods": {
+      "method_count": 56,
+      "il_bytes": 33716,
+      "il_pct": 13.82,
+      "note": "Includes mixed UI/controller methods that call BasicEdition/ReleaseIntegrity/ProtectedArtwork/Releases/Cryptography APIs; reported separately from strict dedicated A-category (4.88%) to prevent inflation."
+    },
+    "extracted_dedicated_a_methods_from_mixed_classes": [
+      {
+        "token": "0x6000046",
+        "type": "Muge.MainWindow",
+        "name": "DrawContactSvg",
+        "il_bytes": 816
+      },
+      {
+        "token": "0x6000047",
+        "type": "Muge.MainWindow",
+        "name": "BuildContactCard",
+        "il_bytes": 1050
+      },
+      {
+        "token": "0x600006f",
+        "type": "Muge.MainWindow",
+        "name": "Homepage",
+        "il_bytes": 11
+      },
+      {
+        "token": "0x600008e",
+        "type": "Muge.MainWindow",
+        "name": "BuildProfileCenter",
+        "il_bytes": 2637
+      },
+      {
+        "token": "0x600008f",
+        "type": "Muge.MainWindow",
+        "name": "AccountAction",
+        "il_bytes": 6
+      },
+      {
+        "token": "0x60004d3",
+        "type": "Muge.MainWindow+<>c",
+        "name": "<RenderFinalLibrary>b__59_1",
+        "il_bytes": 6
+      },
+      {
+        "token": "0x60004d4",
+        "type": "Muge.MainWindow+<>c",
+        "name": "<RenderFinalLibrary>b__59_2",
+        "il_bytes": 6
+      },
+      {
+        "token": "0x60004d5",
+        "type": "Muge.MainWindow+<>c",
+        "name": "<BuildFinalPoster>b__73_0",
+        "il_bytes": 6
+      },
+      {
+        "token": "0x600058f",
+        "type": "Muge.MainWindow+<>c__DisplayClass171_0",
+        "name": "<BuildProfileCenter>b__0",
+        "il_bytes": 19
+      },
+      {
+        "token": "0x6000591",
+        "type": "Muge.MainWindow+<>c__DisplayClass171_1",
+        "name": "<BuildProfileCenter>b__1",
+        "il_bytes": 72
+      },
+      {
+        "token": "0x60005b6",
+        "type": "Muge.MainWindow+<>c__DisplayClass189_1",
+        "name": "<BuildInfoPage>b__5",
+        "il_bytes": 249
+      },
+      {
+        "token": "0x60005ea",
+        "type": "Muge.MainWindow+<>c__DisplayClass69_0",
+        "name": "<BuildContactCard>b__0",
+        "il_bytes": 28
+      },
+      {
+        "token": "0x60005eb",
+        "type": "Muge.MainWindow+<>c__DisplayClass69_0",
+        "name": "<BuildContactCard>b__1",
+        "il_bytes": 12
+      },
+      {
+        "token": "0x60005ec",
+        "type": "Muge.MainWindow+<>c__DisplayClass69_0",
+        "name": "<BuildContactCard>g__ContactRow|2",
+        "il_bytes": 918
+      },
+      {
+        "token": "0x60005ed",
+        "type": "Muge.MainWindow+<>c__DisplayClass69_0",
+        "name": "<BuildContactCard>b__4",
+        "il_bytes": 17
+      },
+      {
+        "token": "0x60005ef",
+        "type": "Muge.MainWindow+<>c__DisplayClass69_1",
+        "name": "<BuildContactCard>b__3",
+        "il_bytes": 131
+      },
+      {
+        "token": "0x6000616",
+        "type": "Muge.MainWindow+<Upgrade>d__162",
+        "name": "MoveNext",
+        "il_bytes": 796
+      },
+      {
+        "token": "0x6000617",
+        "type": "Muge.MainWindow+<Upgrade>d__162",
+        "name": "SetStateMachine",
+        "il_bytes": 13
+      },
+      {
+        "token": "0x6000120",
+        "type": "Muge.Cinema",
+        "name": "VerifySignature",
+        "il_bytes": 103
+      },
+      {
+        "token": "0x6000309",
+        "type": "Muge.Product",
+        "name": "Resource",
+        "il_bytes": 54
+      },
+      {
+        "token": "0x600030a",
+        "type": "Muge.Product",
+        "name": "Hash",
+        "il_bytes": 53
+      },
+      {
+        "token": "0x600030b",
+        "type": "Muge.Product",
+        "name": "EnsurePayload",
+        "il_bytes": 513
+      }
+    ],
+    "us_strings_breakdown": {
+      "B_C_General_UI_Text_Misc": {
+        "count": 1640,
+        "utf16_bytes": 58752,
+        "count_pct": 75.96,
+        "bytes_pct": 63.9
+      },
+      "B_UI_Styles_Colors_Assets": {
+        "count": 252,
+        "utf16_bytes": 20592,
+        "count_pct": 11.67,
+        "bytes_pct": 22.4
+      },
+      "A_Auth_Crypto_Paywall_Commercial_License": {
+        "count": 89,
+        "utf16_bytes": 3740,
+        "count_pct": 4.12,
+        "bytes_pct": 4.07
+      },
+      "B_Engine_Bridge_Config_Logs": {
+        "count": 178,
+        "utf16_bytes": 8864,
+        "count_pct": 8.24,
+        "bytes_pct": 9.64
+      }
+    },
+    "manifest_resources_breakdown": {
+      "Engine_Payload_ZIP": {
+        "count": 1,
+        "bytes": 203984033,
+        "total_bytes_pct": 78.17
+      },
+      "Encrypted_Artwork_MG5ART01": {
+        "count": 1,
+        "bytes": 38778544,
+        "total_bytes_pct": 14.86,
+        "non_payload_bytes_pct": 68.06
+      },
+      "Crypto_Keys_RSA_AES": {
+        "count": 3,
+        "bytes": 862,
+        "total_bytes_pct": 0.0,
+        "non_payload_bytes_pct": 0.0
+      },
+      "Encrypted_Config_MUGE0501": {
+        "count": 6,
+        "bytes": 25680,
+        "total_bytes_pct": 0.01,
+        "non_payload_bytes_pct": 0.05
+      },
+      "UI_Static_Assets_PNG_SVG_GIF": {
+        "count": 192,
+        "bytes": 18170246,
+        "total_bytes_pct": 6.96,
+        "non_payload_bytes_pct": 31.89
+      }
+    }
+  },
+  "layer2_cpp_engine": {
+    "muge_env_switches": {
+      "ascii_count": 28,
+      "utf16le_count": 119,
+      "raw_sum_ascii_plus_utf16": 147,
+      "overlap_both_encodings": [
+        "MUGE_V05_NATIVE_NR"
+      ],
+      "unique_count": 146,
+      "categories": {
+        "FrameGen_Pacing_OpticalFlow_Capture": {
+          "count": 96,
+          "pct": 65.75,
+          "switches": [
+            "MUGE_AG_SPREAD",
+            "MUGE_AH_TIMED_CROP",
+            "MUGE_AL_FIXED",
+            "MUGE_AR_CADENCE_ONLY",
+            "MUGE_BA_TOLERANCE",
+            "MUGE_BB_LEAD",
+            "MUGE_BC_EDGE",
+            "MUGE_BO_STABLE",
+            "MUGE_CAMERA_CONSENSUS",
+            "MUGE_CB_RUN_SAMPLE",
+            "MUGE_CC_EVEN",
+            "MUGE_CF_PHASE",
+            "MUGE_CG_ALIGN",
+            "MUGE_CH_PAIR",
+            "MUGE_CI_CLOCK",
+            "MUGE_CK_SOURCE",
+            "MUGE_CU_RECOVER",
+            "MUGE_D4_FG2_LOW_SWAPCHAIN",
+            "MUGE_D4_FG_FIXED_REFRESH",
+            "MUGE_D4_FG_PACING_TEST",
+            "MUGE_D4_LEGACY_CHECKS",
+            "MUGE_D4_RTX30_COMPAT",
+            "MUGE_FAST_FLOW_VERIFY",
+            "MUGE_NATIVE_WAYPOINT",
+            "MUGE_PACE6_HUD",
+            "MUGE_PACE7_SYNC",
+            "MUGE_PACE8_WAKE",
+            "MUGE_PACE9_LONG",
+            "MUGE_QHD_FLOW_MODE",
+            "MUGE_REPLAY_CONFIDENCE_QA",
+            "MUGE_STAIR_RECOVERY",
+            "MUGE_STAIR_VERTICAL",
+            "MUGE_STAIR_VERTICAL_DENSIFY",
+            "MUGE_V041_AMDOF_75",
+            "MUGE_V041_AMDOF_REUSE_CONSTANTS",
+            "MUGE_V041_APP_EVEN_DELIVERY",
+            "MUGE_V041_DLSS_DIRECT_INPUT",
+            "MUGE_V041_DLSS_FG_GPU_TIMING",
+            "MUGE_V041_DLSS_MOTION_VARIANT",
+            "MUGE_V041_FG_CONTINUITY",
+            "MUGE_V041_FG_DISPLAY_FEEDBACK",
+            "MUGE_V041_FG_EVIDENCE_DELAY",
+            "MUGE_V041_FG_EVIDENCE_TRIGGER",
+            "MUGE_V041_FG_LIVE_EVIDENCE",
+            "MUGE_V041_FG_MOTION_CONFIDENCE",
+            "MUGE_V041_FG_PAIR_MIDPOINT",
+            "MUGE_V041_FG_PARALLEL_CAPTURE",
+            "MUGE_V041_FG_SCANOUT_PHASE",
+            "MUGE_V041_FG_SOURCE_TIME",
+            "MUGE_V041_FG_SURFACE_REPAIR",
+            "MUGE_V041_FG_TWO_REFRESH",
+            "MUGE_V041_FG_VSYNC",
+            "MUGE_V041_PAIR_DUMP",
+            "MUGE_V041_REJECT_UNSAFE_GENERATED",
+            "MUGE_V041_VALIDATE_GENERATED_FRAME",
+            "MUGE_V041_VIDEO_MOTION",
+            "MUGE_V041_VIDEO_MOTION_2X",
+            "MUGE_V041_XESS_EARLY_ACK",
+            "MUGE_V041_XESS_HARDWARE_FLOW",
+            "MUGE_V041_XESS_INPUT_OVERLAP",
+            "MUGE_V041_XESS_PAIR_PACING",
+            "MUGE_V041_XESS_PAIR_REPAIR",
+            "MUGE_V04_ABOVE_NORMAL_GPU_PRIORITY_PROBE",
+            "MUGE_V04_AMD_FLOW_DIRECTION_DIR",
+            "MUGE_V04_ASYNC_PUBLICATION_PROBE",
+            "MUGE_V04_CONTENT_FIRST",
+            "MUGE_V04_DUAL_NR_FAST",
+            "MUGE_V04_FG_DIAGNOSTIC_TAG",
+            "MUGE_V04_FG_RESPONSIVE_CAPTURE",
+            "MUGE_V04_GAME_GPU_HEADROOM",
+            "MUGE_V04_HIGH_GPU_PRIORITY_PROBE",
+            "MUGE_V04_NOFG_CADENCE",
+            "MUGE_V04_NOFG_DIRECT_PRESENT",
+            "MUGE_V04_NOFG_DIRECT_REFERENCE",
+            "MUGE_V04_NOFG_EARLY_ACK",
+            "MUGE_V04_NOFG_FREE_PRODUCER",
+            "MUGE_V04_NOFG_HEADROOM_45",
+            "MUGE_V04_NORMAL_GPU_PRIORITY_PROBE",
+            "MUGE_V04_PRESENT_COPY_OPT",
+            "MUGE_V04_REUSE_PRESENTED_SCENE",
+            "MUGE_V04_UI_FG_DIAGNOSTIC_FRAME",
+            "MUGE_V04_UI_FG_ORIGINAL_FRAME",
+            "MUGE_V04_UI_FG_PROBE",
+            "MUGE_V04_WGC_PRECOPY_CACHE",
+            "MUGE_V04_WGC_PRECOPY_DEDUP",
+            "MUGE_V04_WGC_REUSE_HISTORY",
+            "MUGE_V04_XESS2_SKIP_IDENTITY",
+            "MUGE_V04_XESS_CAPTURE_CADENCE",
+            "MUGE_V04_XESS_CAPTURE_TIMESTAMPS",
+            "MUGE_V04_XESS_FRAME_PAIR",
+            "MUGE_V04_XESS_QUEUE_SYNC",
+            "MUGE_V04_XESS_SOURCE_PACING",
+            "MUGE_V04_XESS_VRR_PROBE",
+            "MUGE_VERTICAL_INTERNAL_FALLBACK",
+            "MUGE_WIDE_FLOW_VERIFY",
+            "MUGE_XESS_CONFIDENCE_QA"
+          ]
+        },
+        "DLSSNR_ImageQuality_Scene": {
+          "count": 22,
+          "pct": 15.07,
+          "switches": [
+            "MUGE_D4_PASSES",
+            "MUGE_D4_PROFILE",
+            "MUGE_D4_SECOND_NR_SIZE",
+            "MUGE_D4_SECOND_RATIO_1440P",
+            "MUGE_D4_SECOND_RATIO_2160P",
+            "MUGE_LIGHT_PROBE",
+            "MUGE_V04_NR_COMPACT_NATIVE",
+            "MUGE_V04_NR_EVAL_AUDIT",
+            "MUGE_V04_NR_FIXED_SEQUENCE",
+            "MUGE_V04_NR_GUIDANCE_REUSE",
+            "MUGE_V04_NR_HALO",
+            "MUGE_V04_NR_NATIVE_RESIDUAL",
+            "MUGE_V04_NR_OUTPUT_REGION_ONLY",
+            "MUGE_V04_NR_QUEUE_HIGH",
+            "MUGE_V04_NR_REFERENCE_WARM",
+            "MUGE_V04_NR_REGION_COMPARE",
+            "MUGE_V04_NR_ROI_PROBE",
+            "MUGE_V04_NR_ROI_SENTINEL",
+            "MUGE_V04_NR_SCENE_MASK",
+            "MUGE_V04_NR_TWO_REGIONS_PROBE",
+            "MUGE_V05_NATIVE_NR",
+            "MUGE_V05_WOW_SCENE"
+          ]
+        },
+        "IPC_Control_Record_Compare": {
+          "count": 12,
+          "pct": 8.22,
+          "switches": [
+            "MUGE_RECORDINGS_DIR",
+            "MUGE_V02_RECORD",
+            "MUGE_V03_COMPARE_HOST",
+            "MUGE_V03_KEEP_RUNNING",
+            "MUGE_V04_DEATH_REPLAY",
+            "MUGE_V04_HIGHLIGHT",
+            "MUGE_V04_REPLAY_GPU_SCALE",
+            "MUGE_V1_QUIT",
+            "MUGE_V1_SCALE_TARGET",
+            "MUGE_V1_SHOWME",
+            "MUGE_V2_ACTION",
+            "MUGE_WINDOWED_ENHANCEMENT"
+          ]
+        },
+        "GPU_Selection_Diagnostics": {
+          "count": 7,
+          "pct": 4.79,
+          "switches": [
+            "MUGE_GPU_ACTUAL",
+            "MUGE_GPU_DESC_FAILED",
+            "MUGE_GPU_ENUM",
+            "MUGE_GPU_ENUM_FAILED",
+            "MUGE_GPU_LUID",
+            "MUGE_GPU_REQUEST",
+            "MUGE_GPU_SELECTION"
+          ]
+        },
+        "UI_Protection_HUD": {
+          "count": 6,
+          "pct": 4.11,
+          "switches": [
+            "MUGE_V04_UI_DIAGNOSTIC_FRAME",
+            "MUGE_V04_UI_FIXED",
+            "MUGE_V04_UI_REGIONS",
+            "MUGE_V04_UI_SHORTCUT",
+            "MUGE_V04_UI_STATE",
+            "MUGE_V04_UI_SWITCH_SHARED"
+          ]
+        },
+        "Commercial_Tier_Owner": {
+          "count": 2,
+          "pct": 1.37,
+          "switches": [
+            "MUGE_OWNER_4K_TUNING",
+            "MUGE_V05_NR_TIER"
+          ]
+        },
+        "IPC_Cinema_Token_Borderline": {
+          "count": 1,
+          "pct": 0.68,
+          "switches": [
+            "MUGE_CINEMA_TOKEN"
+          ]
+        }
+      }
+    },
+    "embedded_hlsl": {
+      "all_blocks_count": 36,
+      "all_raw_bytes": 437912,
+      "all_raw_lines": 9289,
+      "saog0721_original_blocks": 17,
+      "saog0721_original_bytes": 37830,
+      "saog0721_original_lines": 953,
+      "muge_added_blocks": 19,
+      "muge_added_raw_bytes": 400082,
+      "muge_added_raw_lines": 8336,
+      "cbuffer_subset_reconciliation": {
+        "blocks": 20,
+        "raw_bytes": 376736,
+        "raw_lines": 7722,
+        "pair_dedup_removed_bytes": 167979,
+        "pair_dedup_removed_lines": 3347,
+        "pair_dedup_remaining_bytes": 208757,
+        "pair_dedup_remaining_lines": 4375,
+        "note": "Explains why prior cbuffer-matched scan yielded 376,799 B raw -> 208,818 B dedup (4,391 lines): 376,799 - 208,818 = 167,981 B = exact size of the 2 duplicated 4K copies (0x549400 + 0x55e120) that differ by only 3 lines each from the 2K copies."
+      },
+      "four_giant_copies_analysis": {
+        "copy1_2k_nowitness": {
+          "offset": "0x452360",
+          "bytes": 82726,
+          "lines": 1646
+        },
+        "copy2_2k_witness": {
+          "offset": "0x4666b0",
+          "bytes": 85255,
+          "lines": 1701
+        },
+        "copy3_4k_witness": {
+          "offset": "0x549400",
+          "bytes": 85255,
+          "lines": 1701,
+          "diff_vs_copy2_lines": 3
+        },
+        "copy4_4k_nowitness": {
+          "offset": "0x55e120",
+          "bytes": 82726,
+          "lines": 1646,
+          "diff_vs_copy1_lines": 3
+        },
+        "total_4copy_bytes": 335962,
+        "total_4copy_lines": 6694,
+        "copy1_vs_copy2_identical_lines": 1605,
+        "copy1_vs_copy2_identical_pct": 97.51,
+        "true_unique_lines_4way": 1742,
+        "four_way_redundancy_pct": 73.98
+      },
+      "muge_added_dedup_summary": {
+        "pair_dedup_bytes": 231445,
+        "pair_dedup_lines": 4972,
+        "pair_dedup_redundancy_bytes_pct": 42.15,
+        "pair_dedup_redundancy_lines_pct": 40.36,
+        "four_way_true_unique_bytes": 150391,
+        "four_way_true_unique_lines": 3367,
+        "four_way_redundancy_bytes_pct": 62.41,
+        "four_way_redundancy_lines_pct": 59.61
+      },
+      "blocks": [
+        {
+          "offset": "0x4318a0",
+          "bytes": 2721,
+          "lines": 61,
+          "has_cbuffer": false,
+          "origin": "MUGE_Added",
+          "function": "UI_Protection_Probe",
+          "sha256_12": "d346ac6419ec"
+        },
+        {
+          "offset": "0x44a9b1",
+          "bytes": 363,
+          "lines": 5,
+          "has_cbuffer": true,
+          "origin": "MUGE_Added",
+          "function": "LightProbe_Blit",
+          "sha256_12": "63deb8ef06cb"
+        },
+        {
+          "offset": "0x452361",
+          "bytes": 82725,
+          "lines": 1646,
+          "has_cbuffer": true,
+          "origin": "MUGE_Added",
+          "function": "Motion_Interpolation_4Copy",
+          "sha256_12": "8f0654f15ede"
+        },
+        {
+          "offset": "0x4666b1",
+          "bytes": 85254,
+          "lines": 1701,
+          "has_cbuffer": true,
+          "origin": "MUGE_Added",
+          "function": "Motion_Interpolation_4Copy",
+          "sha256_12": "d2b949c23a3a"
+        },
+        {
+          "offset": "0x4a6551",
+          "bytes": 658,
+          "lines": 17,
+          "has_cbuffer": false,
+          "origin": "MUGE_Added",
+          "function": "OpticalFlow_MotionRepair",
+          "sha256_12": "6e4992d90fe7"
+        },
+        {
+          "offset": "0x4a67f1",
+          "bytes": 9609,
+          "lines": 268,
+          "has_cbuffer": false,
+          "origin": "MUGE_Added",
+          "function": "OpticalFlow_MotionRepair",
+          "sha256_12": "333245185597"
+        },
+        {
+          "offset": "0x4a8d81",
+          "bytes": 230,
+          "lines": 10,
+          "has_cbuffer": false,
+          "origin": "MUGE_Added",
+          "function": "OpticalFlow_MotionRepair",
+          "sha256_12": "4937e397d318"
+        },
+        {
+          "offset": "0x4a8e71",
+          "bytes": 3479,
+          "lines": 92,
+          "has_cbuffer": false,
+          "origin": "MUGE_Added",
+          "function": "FG_Confidence_QA_Debug",
+          "sha256_12": "6fd625a061e2"
+        },
+        {
+          "offset": "0x4a9c11",
+          "bytes": 3623,
+          "lines": 86,
+          "has_cbuffer": false,
+          "origin": "MUGE_Added",
+          "function": "FG_Confidence_QA_Debug",
+          "sha256_12": "d1e7f622ef37"
+        },
+        {
+          "offset": "0x4e3e31",
+          "bytes": 4159,
+          "lines": 90,
+          "has_cbuffer": false,
+          "origin": "MUGE_Added",
+          "function": "FG_Confidence_QA_Debug",
+          "sha256_12": "12c2137599c0"
+        },
+        {
+          "offset": "0x549401",
+          "bytes": 85254,
+          "lines": 1701,
+          "has_cbuffer": true,
+          "origin": "MUGE_Added",
+          "function": "Motion_Interpolation_4Copy",
+          "sha256_12": "924b2e894f5c"
+        },
+        {
+          "offset": "0x55e121",
+          "bytes": 82725,
+          "lines": 1646,
+          "has_cbuffer": true,
+          "origin": "MUGE_Added",
+          "function": "Motion_Interpolation_4Copy",
+          "sha256_12": "88e59f2e2e99"
+        },
+        {
+          "offset": "0x575df1",
+          "bytes": 27539,
+          "lines": 711,
+          "has_cbuffer": false,
+          "origin": "MUGE_Added",
+          "function": "OpticalFlow_MotionRepair",
+          "sha256_12": "92257fe6ba14"
+        },
+        {
+          "offset": "0x57c991",
+          "bytes": 715,
+          "lines": 20,
+          "has_cbuffer": true,
+          "origin": "MUGE_Added",
+          "function": "OpticalFlow_MotionRepair",
+          "sha256_12": "4c0296db607d"
+        },
+        {
+          "offset": "0x57cc61",
+          "bytes": 2334,
+          "lines": 60,
+          "has_cbuffer": true,
+          "origin": "MUGE_Added",
+          "function": "OpticalFlow_MotionRepair",
+          "sha256_12": "bd9fcf8d474f"
+        },
+        {
+          "offset": "0x59bbc1",
+          "bytes": 1519,
+          "lines": 47,
+          "has_cbuffer": true,
+          "origin": "MUGE_Added",
+          "function": "OpticalFlow_MotionRepair",
+          "sha256_12": "cc67e901b928"
+        },
+        {
+          "offset": "0x59eac1",
+          "bytes": 6497,
+          "lines": 159,
+          "has_cbuffer": true,
+          "origin": "SAOG0721_Original",
+          "function": "HDR_ColorTransform",
+          "sha256_12": "c46669b802ec"
+        },
+        {
+          "offset": "0x5a07e1",
+          "bytes": 657,
+          "lines": 21,
+          "has_cbuffer": true,
+          "origin": "SAOG0721_Original",
+          "function": "HDR_ColorTransform",
+          "sha256_12": "3b29fb4dc570"
+        },
+        {
+          "offset": "0x5a0a81",
+          "bytes": 450,
+          "lines": 12,
+          "has_cbuffer": false,
+          "origin": "SAOG0721_Original",
+          "function": "HDR_ColorTransform",
+          "sha256_12": "7cb58a47cad0"
+        },
+        {
+          "offset": "0x5a7601",
+          "bytes": 2794,
+          "lines": 62,
+          "has_cbuffer": false,
+          "origin": "MUGE_Added",
+          "function": "OpticalFlow_MotionRepair",
+          "sha256_12": "7e5fb61da859"
+        },
+        {
+          "offset": "0x5a80f1",
+          "bytes": 658,
+          "lines": 17,
+          "has_cbuffer": false,
+          "origin": "MUGE_Added",
+          "function": "OpticalFlow_MotionRepair",
+          "sha256_12": "6e4992d90fe7"
+        },
+        {
+          "offset": "0x5a8391",
+          "bytes": 3723,
+          "lines": 96,
+          "has_cbuffer": false,
+          "origin": "MUGE_Added",
+          "function": "FG_Confidence_QA_Debug",
+          "sha256_12": "312f2919d533"
+        },
+        {
+          "offset": "0x5a9831",
+          "bytes": 2175,
+          "lines": 56,
+          "has_cbuffer": true,
+          "origin": "SAOG0721_Original",
+          "function": "HDR_ColorTransform",
+          "sha256_12": "bad8a552c164"
+        },
+        {
+          "offset": "0x5ad4a1",
+          "bytes": 1832,
+          "lines": 52,
+          "has_cbuffer": true,
+          "origin": "SAOG0721_Original",
+          "function": "DLSSNR_Resample_SAOG0721",
+          "sha256_12": "d00de425abb5"
+        },
+        {
+          "offset": "0x5adc01",
+          "bytes": 2543,
+          "lines": 64,
+          "has_cbuffer": true,
+          "origin": "SAOG0721_Original",
+          "function": "DLSSNR_Resample_SAOG0721",
+          "sha256_12": "003b61cecebe"
+        },
+        {
+          "offset": "0x5ae611",
+          "bytes": 1587,
+          "lines": 47,
+          "has_cbuffer": true,
+          "origin": "SAOG0721_Original",
+          "function": "DLSSNR_Resample_SAOG0721",
+          "sha256_12": "a8a5b937efc3"
+        },
+        {
+          "offset": "0x5aec81",
+          "bytes": 353,
+          "lines": 11,
+          "has_cbuffer": false,
+          "origin": "SAOG0721_Original",
+          "function": "DLSSNR_Resample_SAOG0721",
+          "sha256_12": "7123a2c5463e"
+        },
+        {
+          "offset": "0x5aee01",
+          "bytes": 2255,
+          "lines": 66,
+          "has_cbuffer": true,
+          "origin": "SAOG0721_Original",
+          "function": "DLSSNR_Resample_SAOG0721",
+          "sha256_12": "b0561cfc9cd5"
+        },
+        {
+          "offset": "0x5af7f1",
+          "bytes": 5136,
+          "lines": 127,
+          "has_cbuffer": true,
+          "origin": "SAOG0721_Original",
+          "function": "DLSSNR_Resample_SAOG0721",
+          "sha256_12": "5dd4327b25fa"
+        },
+        {
+          "offset": "0x5b1681",
+          "bytes": 1045,
+          "lines": 34,
+          "has_cbuffer": true,
+          "origin": "SAOG0721_Original",
+          "function": "DLSSNR_Temporal_SAOG0721",
+          "sha256_12": "12f3abb4b148"
+        },
+        {
+          "offset": "0x5b1ba1",
+          "bytes": 1371,
+          "lines": 35,
+          "has_cbuffer": true,
+          "origin": "SAOG0721_Original",
+          "function": "DLSSNR_Temporal_SAOG0721",
+          "sha256_12": "151a1a29bf9d"
+        },
+        {
+          "offset": "0x5b2101",
+          "bytes": 8456,
+          "lines": 179,
+          "has_cbuffer": true,
+          "origin": "SAOG0721_Original",
+          "function": "DLSSNR_Temporal_SAOG0721",
+          "sha256_12": "f2c265729c2b"
+        },
+        {
+          "offset": "0x5b4991",
+          "bytes": 475,
+          "lines": 13,
+          "has_cbuffer": false,
+          "origin": "SAOG0721_Original",
+          "function": "DLSSNR_Resample_SAOG0721",
+          "sha256_12": "7754a1def5e3"
+        },
+        {
+          "offset": "0x5b4b71",
+          "bytes": 352,
+          "lines": 10,
+          "has_cbuffer": false,
+          "origin": "SAOG0721_Original",
+          "function": "DLSSNR_Resample_SAOG0721",
+          "sha256_12": "4e703d9c2bd1"
+        },
+        {
+          "offset": "0x5b5881",
+          "bytes": 353,
+          "lines": 11,
+          "has_cbuffer": false,
+          "origin": "SAOG0721_Original",
+          "function": "DLSSNR_Resample_SAOG0721",
+          "sha256_12": "7123a2c5463e"
+        },
+        {
+          "offset": "0x5b93d1",
+          "bytes": 2293,
+          "lines": 56,
+          "has_cbuffer": true,
+          "origin": "SAOG0721_Original",
+          "function": "OpticalFlow_SAOG0721",
+          "sha256_12": "a48d52721264"
+        }
+      ]
+    }
+  }
+}
